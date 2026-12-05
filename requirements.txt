@@ -1,0 +1,12 @@
+torch>=2.0.0
+torchmetrics
+numpy
+pandas
+scipy
+scikit-learn
+python-dotenv
+tqdm
+tensorboard
+pytorch-tabnet
+openpyxl
+wandb
